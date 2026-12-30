@@ -1,0 +1,4 @@
+interface:
+  display_name: "CoupleToon 3.1 · 连续剧情漫画"
+  short_description: "真人电影漫画与多画风连载，按故事拆镜、自动搭配服装场景、核对七项叙事证据"
+  default_prompt: "用 $coupletoon 读取角色档案与前情，按作品选择真人电影或原画风，补齐因果与情绪变化，按剧情选衣选景，采用亚洲人形象和轻量排字，逐格生成独立竖图，用动作或呼应收尾，审核后归档。"

@@ -1,0 +1,8 @@
+{
+  "name": "panelhouse-3d-shelf",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "python3 prepare_library.py --index-only && vite build && python3 export_preview.py", "start": "python3 serve_library.py", "dev": "python3 prepare_library.py --index-only && vite --host 127.0.0.1"},
+  "dependencies": {"react": "^19.0.0", "react-dom": "^19.0.0", "three": "^0.182.0"},
+  "devDependencies": {"vite": "^7.0.0", "typescript": "^5.9.0", "@types/react": "^19.0.0", "@types/react-dom": "^19.0.0", "@types/three": "^0.182.0"}
+}

@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+web/design/shelf-3d/library-index.json
+web/design/bookshelf.html
+web/library/*
+!web/library/.gitkeep
