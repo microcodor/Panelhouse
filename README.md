@@ -4,7 +4,7 @@
 
 Panelhouse 把角色设定、故事分镜、逐页审核和本地出版串成一套流程。CoupleToon Skill 负责创作，Web 书架负责展示和阅读。可以从书架抽书、看封面、拖动页边翻页，然后合上放回原位。
 
-![本地 Panelhouse 浅木书架，陈列《阿墨和小满》](web/docs/bookshelf.png)
+![本地 Panelhouse 浅木书架，陈列《阿墨和小满》](web/docs/panelhouse-local-bookshelf.png)
 
 [快速开始](#快速开始) · [用 Codex 创作](#用-codex-创作) · [Skill 全功能](skill/README.md) · [MCP 发布](#mcp-发布) · [文件格式](#文件格式) · [贡献](#贡献)
 
@@ -20,7 +20,7 @@ Panelhouse 把角色设定、故事分镜、逐页审核和本地出版串成一
 - 书架支持样式切换、搜索高亮和封面预览。阅读器支持目录、搜索、阅读灯、书签和续读，小说可切换字体。
 - 网站预览在本机运行。书库生成内容默认保存在被 Git 忽略的 `web/library/`。
 
-![《阿墨和小满》第一集成稿节选在 Panelhouse 双页阅读器中的显示效果](web/docs/comic-reader.png)
+![《阿墨和小满》第一集成稿节选在 Panelhouse 双页阅读器中的显示效果](web/docs/panelhouse-amo-reader-spread.png)
 
 *《阿墨和小满》成稿节选，截自作者本地书架。*
 
