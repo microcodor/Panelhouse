@@ -4,15 +4,15 @@
 
 Panelhouse 把角色设定、故事分镜、逐页审核和本地出版串成一套流程。CoupleToon Skill 负责创作，Web 书架负责展示和阅读。可以从书架抽书、看封面、拖动页边翻页，然后合上放回原位。
 
-![Panelhouse 3D 书架，显示三本原创演示作品](web/docs/bookshelf.png)
+![本地 Panelhouse 浅木书架，陈列《阿墨和小满》](web/docs/bookshelf.png)
 
-[快速开始](#快速开始) · [用 Codex 创作](#用-codex-创作) · [MCP 发布](#mcp-发布) · [文件格式](#文件格式) · [贡献](#贡献)
+[快速开始](#快速开始) · [用 Codex 创作](#用-codex-创作) · [Skill 全功能](skill/README.md) · [MCP 发布](#mcp-发布) · [文件格式](#文件格式) · [贡献](#贡献)
 
 ## 包含什么
 
 | 目录 | 用途 |
 | --- | --- |
-| [`skill/`](skill/) | CoupleToon 的 Codex Skill。支持角色档案、衣橱、常驻场景、真人定妆、分镜、剧情记忆和逐页审核。 |
+| [`skill/`](skill/) | CoupleToon 的 Codex Skill。见[全功能手册和命令速查](skill/README.md)。 |
 | [`web/`](web/) | React、TypeScript 和 Three.js 构建的书架和阅读器。包含本地媒体服务、书库索引、离线 HTML 导出和 MCP 接口。 |
 
 - **漫画**按独立图片的顺序翻页。**小说**把正文排入同一套纸页阅读器。
@@ -20,7 +20,9 @@ Panelhouse 把角色设定、故事分镜、逐页审核和本地出版串成一
 - 书架支持样式切换、搜索高亮和封面预览。阅读器支持目录、搜索、阅读灯、书签和续读，小说可切换字体。
 - 网站预览在本机运行。书库生成内容默认保存在被 Git 忽略的 `web/library/`。
 
-![公开演示漫画在 Panelhouse 的双页阅读器中翻阅](web/docs/comic-reader.png)
+![《阿墨和小满》第一集成稿节选在 Panelhouse 双页阅读器中的显示效果](web/docs/comic-reader.png)
+
+*《阿墨和小满》成稿节选，截自作者本地书架。*
 
 ## 快速开始
 
@@ -78,4 +80,4 @@ Codex 可用 `create_work` 建档、`set_cover` 设置封面，再调用 `stage_
 
 在 `web/design/shelf-3d/` 运行 `npx tsc --noEmit` 和 `npm run build` 检查前端。运行 `python3 skill/scripts/diary.py --help` 查看创作工具命令。
 
-项目采用 [MIT 许可证](LICENSE)。README 的组织参考了 [Best README Template](https://github.com/othneildrew/Best-README-Template) 与 [Kavita](https://github.com/Kareadita/Kavita)。页面截图来自本机 Panelhouse 的演示库。
+项目采用 [MIT 许可证](LICENSE)。README 的组织参考了 [Best README Template](https://github.com/othneildrew/Best-README-Template) 与 [Kavita](https://github.com/Kareadita/Kavita)。MIT 适用于仓库源码与文档。《阿墨和小满》的封面及成稿节选授权用于此处的项目展示，作品权利归作者所有。
