@@ -1,5 +1,7 @@
 # CoupleToon 功能手册
 
+**简体中文** · [English](README.en.md)
+
 CoupleToon 是 Panelhouse 的 Codex 创作 Skill。可以从原创故事、日常记录或已获授权的人物参考开始，交付角色设定、分镜、逐页成稿或一集可阅读的漫画。
 
 ## 完整功能

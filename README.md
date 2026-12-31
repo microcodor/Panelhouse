@@ -1,5 +1,7 @@
 # Panelhouse
 
+**简体中文** · [English](README.en.md)
+
 **用 Codex 创作漫画，在自己的 3D 书架上阅读。**
 
 Panelhouse 把角色设定、故事分镜、逐页审核和本地出版串成一套流程。CoupleToon Skill 负责创作，Web 书架负责展示和阅读。可以从书架抽书、看封面、拖动页边翻页，然后合上放回原位。
